@@ -1,0 +1,14 @@
+# requirements.txt  —  IIT Jodhpur NLU Assignment 2, Problem 1
+# Install with:  pip install -r requirements.txt
+
+requests>=2.28.0          # HTTP client for web scraping
+beautifulsoup4>=4.11.0    # HTML parsing
+lxml>=4.9.0               # Fast HTML/XML parser (used as bs4 backend)
+gensim>=4.3.0             # Word2Vec implementation
+nltk>=3.8.0               # Tokenisation and stop-words
+scikit-learn>=1.2.0       # PCA and t-SNE for dimensionality reduction
+matplotlib>=3.6.0         # Plotting
+wordcloud>=1.9.0          # Word cloud generation
+numpy>=1.23.0             # Numerical operations
+langdetect>=1.0.9         # Language detection (optional; used for filtering)
+tqdm>=4.64.0              # Progress bars
